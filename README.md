@@ -10,7 +10,7 @@ I'm open to full-time roles and freelance projects.
 
 ## Selected work
 
-Most of my code is in private repositories. I'm happy to walk through any of these on a call.
+Most of my code is in private repositories; public ones have a source link. I'm happy to walk through any of these on a call.
 
 <table>
 <tr>
@@ -36,6 +36,22 @@ Link-in-bio for TikTok Shop creators, with backups for sold-out products, a doub
 <br><br><sub>Next.js · Hono · PostgreSQL · Drizzle · Turborepo</sub>
 </td>
 <td width="50%" valign="top">
+<img src="assets/inbrowser.png" alt="InBrowser with a PDF open in the page editor">
+<h3>InBrowser</h3>
+Twenty PDF tools that run in the browser. Files never leave your device, and it works offline.
+<br><br><sub>React · PDF.js · Tailwind CSS</sub>
+<br><a href="https://pdf-neon-nine.vercel.app">Live site</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/genioai.png" alt="GenioAI: six cards, one for each AI tool">
+<h3>GenioAI</h3>
+AI tools for content: articles, blog titles, images, background removal and resume review. In beta.
+<br><br><sub>React · Express · PostgreSQL · OpenAI</sub>
+<br><a href="https://genio-ai-pi.vercel.app">Live site</a> · <a href="https://github.com/Kamran534/genioAI">Source</a>
+</td>
+<td width="50%" valign="top">
 <img src="assets/khridar.png" alt="Khridar property website home page">
 <h3>Khridar</h3>
 Property listings for the web and Android: browse, search and publish homes. Built with a team.
@@ -44,16 +60,46 @@ Property listings for the web and Android: browse, search and publish homes. Bui
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/solux-studio.png" alt="Solux Studio website, UI and UX design page">
-<h3>Solux Studio</h3>
-Website and blog admin for a design agency, with services and case studies. Built with a team.
-<br><br><sub>Next.js · MongoDB · Tailwind CSS · Framer Motion</sub>
+<img src="assets/school-management-system.png" alt="School dashboard with attendance and fees">
+<h3>School Management System</h3>
+Students, attendance, timetables and fees. I redesigned an existing system by Kim Lyheng and added Urdu, printed documents and deployment.
+<br><br><sub>React · Express · MySQL · Docker</sub>
 </td>
 <td width="50%" valign="top">
 <img src="assets/password-manager.png" alt="Password manager login boxes, one of them open">
 <h3>Password Manager</h3>
 An offline Android vault. Logins stay encrypted on the phone, with no account, no server and no internet permission.
 <br><br><sub>Kotlin · Jetpack Compose · SQLCipher · Argon2</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/md-viewer.png" alt="MD Viewer with highlighted sentences in a Markdown file">
+<h3>MD Viewer</h3>
+A Markdown reader that keeps your highlights, even after you close or rename the file.
+<br><br><sub>React · TypeScript · IndexedDB</sub>
+<br><a href="https://github.com/Kamran534/MD-VIEWER">Source</a>
+</td>
+<td width="50%" valign="top">
+<img src="assets/solux-studio.png" alt="Solux Studio website, UI and UX design page">
+<h3>Solux Studio</h3>
+Website and blog admin for a design agency, with services and case studies. Built with a team.
+<br><br><sub>Next.js · MongoDB · Tailwind CSS · Framer Motion</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/blogsquare.png" alt="BlogSquare landing page">
+<h3>BlogSquare</h3>
+The website design for a blogging platform. An early version: landing page, contact page and themes.
+<br><br><sub>Next.js · TypeScript · Tailwind CSS</sub>
+<br><a href="https://github.com/Kamran534/BlogSquare">Source</a>
+</td>
+<td width="50%" valign="top">
+<img src="assets/trading-charts.png" alt="Candlestick chart with sample prices">
+<h3>Trading Charts</h3>
+Live candlestick charts for currency pairs, on the web and inside a mobile app. Built with a teammate.
+<br><br><sub>React · SignalR · Lightweight Charts</sub>
 </td>
 </tr>
 </table>
