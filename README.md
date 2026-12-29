@@ -6,7 +6,7 @@ I take a feature from the database schema to the button a customer presses, and 
 
 I'm open to full-time roles and freelance projects.
 
-[Email](mailto:kamran534055@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammad-kamran-b36959280/) · [Portfolio](https://portfolio-v2-alpha-sand.vercel.app)
+[Email](mailto:kamran534055@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammad-kamran-b36959280/) · [Portfolio](https://www.kamrancodes.online)
 
 ## Selected work
 
@@ -15,13 +15,13 @@ Most of my code is in private repositories; public ones have a source link. I'm 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://portfolio-v2-alpha-sand.vercel.app"><img src="assets/portfolio-site.png" alt="My portfolio website, laid out like a code editor"></a>
+<a href="https://www.kamrancodes.online"><img src="assets/portfolio-site.png" alt="My portfolio website, laid out like a code editor"></a>
 </td>
 <td width="50%" valign="top">
 <h3>Portfolio website</h3>
 My own site, which you browse like a code editor: every project is a file with its screens, the layers I built and the tools I used. It has light and dark themes and a command palette.
 <br><br><sub>React · TypeScript · Vite</sub>
-<br><a href="https://portfolio-v2-alpha-sand.vercel.app">Live site</a>
+<br><a href="https://www.kamrancodes.online">Live site</a>
 </td>
 </tr>
 <tr>
