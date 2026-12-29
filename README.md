@@ -15,41 +15,41 @@ Most of my code is in private repositories; public ones have a source link. I'm 
 <table>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/genioai.png" alt="GenioAI home page: Unleash your best work with AI that feels magical">
+<h3>GenioAI</h3>
+AI tools for content: articles, blog titles, images, background removal and resume review. In beta.
+<br><br><sub>React · Express · PostgreSQL · OpenAI</sub>
+<br><a href="https://genio-ai-pi.vercel.app">Live site</a> · <a href="https://github.com/Kamran534/genioAI">Source</a>
+</td>
+<td width="50%" valign="top">
 <img src="assets/nimbazaar.png" alt="NimBazaar desktop app">
 <h3>NimBazaar</h3>
 A wanted-ads marketplace for Pakistan: buyers post what they want and sellers bid. Website, admin, API and a Windows app in one repository.
 <br><br><sub>React · Express · PostgreSQL · Socket.IO · Electron</sub>
 <br><a href="https://github.com/Kamran534/nimbazaar-desktop">Desktop app</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <img src="assets/orbit.png" alt="Orbit overview screen with sprint chart and team tasks">
 <h3>Orbit</h3>
 Project management for small product teams: task board, reports, Git integration and tools for Claude Code.
 <br><br><sub>React · NestJS · PostgreSQL · Redis · MCP</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <img src="assets/caught.png" alt="Caught creator dashboard with clicks and orders">
 <h3>Caught</h3>
 Link-in-bio for TikTok Shop creators, with backups for sold-out products, a double-entry ledger and creator payouts.
 <br><br><sub>Next.js · Hono · PostgreSQL · Drizzle · Turborepo</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <img src="assets/inbrowser.png" alt="InBrowser with a PDF open in the page editor">
 <h3>InBrowser</h3>
 Twenty PDF tools that run in the browser. Files never leave your device, and it works offline.
 <br><br><sub>React · PDF.js · Tailwind CSS</sub>
 <br><a href="https://pdf-neon-nine.vercel.app">Live site</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="assets/genioai.png" alt="GenioAI: six cards, one for each AI tool">
-<h3>GenioAI</h3>
-AI tools for content: articles, blog titles, images, background removal and resume review. In beta.
-<br><br><sub>React · Express · PostgreSQL · OpenAI</sub>
-<br><a href="https://genio-ai-pi.vercel.app">Live site</a> · <a href="https://github.com/Kamran534/genioAI">Source</a>
 </td>
 <td width="50%" valign="top">
 <img src="assets/khridar.png" alt="Khridar property website home page">
