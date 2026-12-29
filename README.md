@@ -15,7 +15,7 @@ Most of my code is in private repositories; public ones have a source link. I'm 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/genioai.png" alt="GenioAI home page: Unleash your best work with AI that feels magical">
+<img src="assets/genioai-home.png" alt="GenioAI home page: Unleash your best work with AI that feels magical">
 <h3>GenioAI</h3>
 AI tools for content: articles, blog titles, images, background removal and resume review. In beta.
 <br><br><sub>React · Express · PostgreSQL · OpenAI</sub>
