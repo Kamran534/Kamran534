@@ -15,6 +15,17 @@ Most of my code is in private repositories; public ones have a source link. I'm 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://portfolio-v2-alpha-sand.vercel.app"><img src="assets/portfolio-site.png" alt="My portfolio website, laid out like a code editor"></a>
+</td>
+<td width="50%" valign="top">
+<h3>Portfolio website</h3>
+My own site, which you browse like a code editor: every project is a file with its screens, the layers I built and the tools I used. It has light and dark themes and a command palette.
+<br><br><sub>React · TypeScript · Vite</sub>
+<br><a href="https://portfolio-v2-alpha-sand.vercel.app">Live site</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <img src="assets/genioai-home.png" alt="GenioAI home page: Unleash your best work with AI that feels magical">
 <h3>GenioAI</h3>
 AI tools for content: articles, blog titles, images, background removal and resume review. In beta.
