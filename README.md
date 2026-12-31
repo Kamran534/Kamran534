@@ -26,6 +26,16 @@ My own site, which you browse like a code editor: every project is a file with i
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/store-commerce.webp" alt="Store Commerce POS on a Windows till, in a browser and on a phone">
+</td>
+<td width="50%" valign="top">
+<h3>Store Commerce POS</h3>
+Point of sale for retail stores on Windows, the web and Android, built at TradeUnleashed. Each till keeps selling with no internet and syncs to the Trade Unleashed ERP, with live stock, a cash drawer, reports, receipt printers and FBR invoices. I lead its development.
+<br><br><sub>React · TypeScript · Electron · SQLite · IndexedDB · Node.js · PostgreSQL</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <img src="assets/genioai-home.png" alt="GenioAI home page: Unleash your best work with AI that feels magical">
 <h3>GenioAI</h3>
 AI tools for content: articles, blog titles, images, background removal and resume review. In beta.
